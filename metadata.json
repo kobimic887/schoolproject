@@ -1,0 +1,5 @@
+{
+  "name": "Newton's Laws Simulator",
+  "description": "Interactive physics sandboxes for exploring Newton's three Laws of Motion.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Rubik', sans-serif;
+  background-color: #020617; /* slate-950 */
+  color: #f8fafc; /* slate-50 */
+}
+
+.stars-bg {
+  background-color: #020617;
+  background-image: 
+    radial-gradient(2px 2px at 20px 30px, #ffffff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 40px 70px, #e2e8f0, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 50px 160px, #cbd5e1, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 90px 40px, #ffffff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 130px 80px, #e2e8f0, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 160px 120px, #cbd5e1, rgba(0,0,0,0));
+  background-repeat: repeat;
+  background-size: 200px 200px;
+}
+
+.game-button {
+  transition: all 0.1s ease-in-out;
+}
+.game-button:active {
+  transform: scale(0.95);
+}
